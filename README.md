@@ -164,29 +164,3 @@ Once both servers are running:
 🔗 **Live Demo:** [https://devconnect-ee23c.sevalla.app](https://devconnect-ee23c.sevalla.app)
 
 ---
-
-## 🤝 9. Contributing  
-
-Contributions are always welcome! 💡  
-
-To contribute:
-
-1. **Fork** the repository.  
-2. **Create a new branch:**  
-   ```bash
-   git checkout -b feature-name
-
----
-
-## 📫 Contact
-For any queries or collaboration ideas, feel free to reach out:
-
-**👩‍💻 Author:** Navyasri Kamble  
-📧 **Email:** [navyak1585@gmail.com]  
-🌐 **Portfolio:** [[your-portfolio-link.com](https://navyasri-18.github.io/My_Portfolio/)]  
-💼 **LinkedIn:** [[linkedin.com/in/navyasrikamble](https://www.linkedin.com/in/navyasrikamble/)](#)
-
----
-
-## ⭐ Support
-If you like this project, consider giving it a ⭐ on [GitHub](#) — it helps others discover it too!
